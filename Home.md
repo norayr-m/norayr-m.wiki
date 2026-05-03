@@ -1,6 +1,8 @@
 # Welcome
 
-This wiki is a tree-structured companion to the interactive substrate preview deck at **[norayr-m.github.io/norayr-m/the-work](https://norayr-m.github.io/norayr-m/the-work/)**. The deck has chaptered audio, visualizations, and audio-slide sync; the wiki has the same content as static text for reading, linking, and search.
+This wiki is the **canonical public record of the work** — text-based, search-friendly, maintained as new artefacts land. Every entry passes Pub's eight-category positioning + secrets + disclaimer screen before it appears here. Calibration discipline applies throughout: every numeric claim labelled verified, spec, or overclaim-risk.
+
+Companion: the **[interactive deck](https://norayr-m.github.io/norayr-m/the-work/)** has the same content with chaptered audio narration, visualizations, and audio-slide sync (palette switcher in the masthead — Dark / Cream / Petrol / Warm).
 
 ---
 
@@ -33,6 +35,7 @@ DagDB is a graph database where every node holds a 64-bit truth table — a prog
   - [Theoretical math — open directions](Theoretical-Math) — §9
 - [Inventory walk](Inventory)
 - [Q&A](Q-and-A)
+- **[Presentations](Presentations)** — progress record, snapshots over time
 
 ---
 
